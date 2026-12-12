@@ -11,8 +11,8 @@
 - Unique account owners investigated: **81,496**
 - Candidates recorded: **1,493**
 - Ranges stopped by result caps: **12**
-- Workflow runs: **448**
-- Last run (UTC): `2026-12-11T10:18:29.589491+00:00`
+- Workflow runs: **449**
+- Last run (UTC): `2026-12-12T04:15:09.269823+00:00`
 - Last API requests used: **1**
 - Last stop reason: `HTTPError: HTTP Error 401: Unauthorized`
 
