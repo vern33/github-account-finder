@@ -2,7 +2,7 @@
 
 Generated incrementally by GitHub Actions in discovery order. New candidates are appended at the end.
 
-Last run: `2026-12-24T23:29:38.400610+00:00`  
+Last run: `2026-12-25T06:10:38.022040+00:00`  
 Repositories inspected: `92170`  
 Candidates: `1493`
 
